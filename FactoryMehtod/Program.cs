@@ -36,4 +36,5 @@ switch (opcion)
 
 Perro perro = creador.FactoryMethod();
 perro.MostrarTipo();
-   
+
+Console.WriteLine("\nPrueba pull request");
