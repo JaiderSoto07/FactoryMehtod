@@ -8,7 +8,8 @@ Console.WriteLine($"\n1 - Perro Normal" +
 	"\n2 - Perro Policia" +
 	"\n3 - Perro Robot" +
 	"\n4 - Perro Pastor" +
-	"\n5 - Perro Callejero");
+	"\n5 - Perro Callejero" +
+	"\n6 - Perro Pistero");
 
 int opcion = int.Parse(Console.ReadLine());
 
@@ -28,6 +29,9 @@ switch (opcion)
 		break;
 	case 5:
 		creador = new CreadorPerroCallejero();
+		break;
+	case 6:
+		creador = new CreadorPerroPistero();
 		break;
 	default:
 		Console.WriteLine("Opción no válida");
